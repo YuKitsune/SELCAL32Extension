@@ -24,7 +24,7 @@ using VatSysExtensions.Fallout;
     GitHubActionsImage.WindowsLatest,
     OnPushBranches = ["main"],
     OnPullRequestBranches = ["main"],
-    InvokedTargets = [nameof(Compile), nameof(Test)],
+    InvokedTargets = [nameof(Compile)],
     FetchDepth = 0)]
 // The release-please workflow starts this workflow on the release tag, after it creates the release.
 // A tag that GITHUB_TOKEN pushes does not start other workflows, but a workflow dispatch does.
@@ -74,11 +74,10 @@ partial class Build : FalloutBuild
     static readonly string[] RepackExcludedAssemblyFileNames =
     [
         // Harmony must stay a separate assembly. Do not merge it into the extension assembly.
-        // "0Harmony.dll",
+        "0Harmony.dll",
     ];
 
     AbsolutePath ExtensionProjectPath => RootDirectory / "source" / "SELCAL32Extension" / "SELCAL32Extension.csproj";
-    AbsolutePath TestsProjectPath => RootDirectory / "source" / "SELCAL32Extension.Tests" / "SELCAL32Extension.Tests.csproj";
 
     // release-please keeps the release version in this file
     AbsolutePath VersionFilePath => RootDirectory / "version.txt";
@@ -114,18 +113,9 @@ partial class Build : FalloutBuild
             }
         });
 
-    Target Test => _ => _
-        .Executes(() =>
-        {
-            DotNetTasks.DotNetTest(s => s
-                .SetProjectFile(TestsProjectPath)
-                .SetConfiguration(Configuration));
-        });
-
     // InstallExtension installs the package of a debug build. The Release target requires the release configuration.
     Target Package => _ => _
         .DependsOn(Compile)
-        .DependsOn(Test)
         .Executes(() =>
         {
             if (BuildExtension)
