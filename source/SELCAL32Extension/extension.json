@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "id": "dev.eoinmotherway.selcal32",
   "name": "SELCAL32",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Adds SELCAL32 support to the vatSys SELCAL window.",
   "entryAssembly": "SELCAL32Extension.dll"
 }
