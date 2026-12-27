@@ -3,9 +3,9 @@ using System.Windows.Forms;
 using MediatR;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
-using MyExtension.Core;
-using MyExtension.ViewModels;
-using MyExtension.Windows;
+using SELCAL32Extension.Core;
+using SELCAL32Extension.ViewModels;
+using SELCAL32Extension.Windows;
 using vatsys;
 using vatsys.Plugin;
 using VatSysExtensions.Core;
@@ -15,7 +15,7 @@ using VatSysExtensions.MediatR;
 using VatSysExtensions.Messaging;
 using VatSysExtensions.Windows;
 
-namespace MyExtension;
+namespace SELCAL32Extension;
 
 /// <summary>
 /// The vatSys extension. The vatSys Extension Host starts and stops it while vatSys runs.
@@ -23,16 +23,16 @@ namespace MyExtension;
 public class Extension : IExtension
 {
 #if DEBUG
-    public const string Name = "My Extension - Debug";
+    public const string Name = "SELCAL32 - Debug";
 #else
-    public const string Name = "My Extension";
+    public const string Name = "SELCAL32";
 #endif
 
     /// <summary>
     /// The name that other plugins use to send messages to this extension.
     /// Should be the same as the ID in extension.json.
     /// </summary>
-    public const string MailboxName = "dev.example.my-extension";
+    public const string MailboxName = "dev.eoinmotherway.selcal32";
 
     // The actions that undo things performed during startup, in the opposite sequence of the startup
     readonly Stack<Action> _stopActions = new();
@@ -46,7 +46,7 @@ public class Extension : IExtension
     {
         services
             // Write logs to a file in the vatSys Files folder, with a new file each day
-            .AddLogging(logging => logging.AddFile(Path.Combine(Helpers.GetFilesFolder(), "MyExtension-{Date}.log")))
+            .AddLogging(logging => logging.AddFile(Path.Combine(Helpers.GetFilesFolder(), "SELCAL32Extension-{Date}.log")))
             .AddErrorWindow(Name)
             .AddWindowManager()
             .AddWorkQueue()

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "id": "dev.example.my-extension",
-  "name": "My Extension",
+  "id": "dev.eoinmotherway.selcal32",
+  "name": "SELCAL32",
   "version": "0.0.0",
   "description": "A vatSys extension made from the vatSys Extension Template.",
-  "entryAssembly": "MyExtension.dll"
+  "entryAssembly": "SELCAL32Extension.dll"
 }

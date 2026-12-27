@@ -1,7 +1,7 @@
 using System.Windows.Controls;
-using MyExtension.ViewModels;
+using SELCAL32Extension.ViewModels;
 
-namespace MyExtension.Windows;
+namespace SELCAL32Extension.Windows;
 
 public partial class CounterView : UserControl
 {

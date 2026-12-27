@@ -1,7 +1,7 @@
 using MediatR;
-using MyExtension.Core.Contracts;
+using SELCAL32Extension.Core.Contracts;
 
-namespace MyExtension.Core.Handlers;
+namespace SELCAL32Extension.Core.Handlers;
 
 public class IncrementCounterHandler(Counter counter) : IRequestHandler<IncrementCounterRequest, int>
 {

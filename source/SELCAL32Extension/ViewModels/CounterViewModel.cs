@@ -1,10 +1,10 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using MediatR;
-using MyExtension.Core.Contracts;
+using SELCAL32Extension.Core.Contracts;
 using VatSysExtensions.Core;
 
-namespace MyExtension.ViewModels;
+namespace SELCAL32Extension.ViewModels;
 
 public partial class CounterViewModel : ObservableObject
 {

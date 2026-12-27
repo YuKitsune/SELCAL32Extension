@@ -1,9 +1,9 @@
-using MyExtension.Core;
-using MyExtension.Core.Contracts;
-using MyExtension.Core.Handlers;
+using SELCAL32Extension.Core;
+using SELCAL32Extension.Core.Contracts;
+using SELCAL32Extension.Core.Handlers;
 using Shouldly;
 
-namespace MyExtension.Tests;
+namespace SELCAL32Extension.Tests;
 
 public class CounterTests
 {

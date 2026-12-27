@@ -1,4 +1,4 @@
-namespace MyExtension;
+namespace SELCAL32Extension;
 
 public static class WindowKeys
 {

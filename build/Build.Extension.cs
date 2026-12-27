@@ -5,9 +5,9 @@ using VatSysExtensions.Fallout;
 // The vatSys extension. The vatSys Extension Host loads it, and can start, stop, and reload it while vatSys runs.
 partial class Build
 {
-    const string ReleaseExtensionName = "MyExtension";
-    const string ExtensionAssemblyFileName = "MyExtension.dll";
-    const string DebugExtensionName = "MyExtension - Debug";
+    const string ReleaseExtensionName = "SELCAL32Extension";
+    const string ExtensionAssemblyFileName = "SELCAL32Extension.dll";
+    const string DebugExtensionName = "SELCAL32Extension - Debug";
 
     string ExtensionDirectoryName => Configuration == Configuration.Debug
         ? DebugExtensionName
