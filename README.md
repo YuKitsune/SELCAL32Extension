@@ -29,36 +29,33 @@ vatSys supports only the 16 SELCAL tones. This extension adds the SELCAL32 tones
 
 ## Installation
 
-Download the extension or the plugin from the [latest release](https://github.com/YuKitsune/SELCAL32Extension/releases/latest).
-The release has two files:
+Download the latest version from the [releases page](https://github.com/YuKitsune/SELCAL32Extension/releases).
+Each release has two files:
 
-- `SELCAL32Extension.<version>.vsext`: The extension. It needs the [vatSys Extension Host](https://github.com/YuKitsune/vatSysToolbox/tree/main/source/VatSysExtensionHost).
-- `SELCAL32Plugin.<version>.zip`: The plugin. It does not need the vatSys Extension Host.
+- `SELCAL32Extension.<version>.vsext`: The extension. Use this file if you have the vatSys Extension Host.
+- `SELCAL32Plugin.<version>.zip`: The plugin. Use this file if you do not have the vatSys Extension Host.
 
 > [!WARNING]
-> Install the extension or the plugin. **Do not install both at the same time.**
-> If you install both, vatSys runs SELCAL32 two times, and SELCAL32 does not operate correctly.
-> Before you install one of them, remove the other.
+> Install the extension **or** the plugin. Do not install both.
 
-### Extension
+### As an extension (recommended)
 
-1. If the plugin is installed, remove it. Delete the `SELCAL32Plugin` directory from the profile `Plugins` directory and from `<vatSys directory>\bin\Plugins`.
-2. Install the [vatSys Extension Host](https://github.com/YuKitsune/vatSysToolbox/tree/main/source/VatSysExtensionHost).
-3. Put the `.vsext` file in one of these directories:
-   - `Documents\vatSys Files\Profiles\<profile name>\Plugins`, to use the extension with one profile.
-   - `<vatSys directory>\bin\Plugins`, to use the extension with all the profiles. The vatSys directory is usually in Program Files. To write to Program Files, you must have administrator privileges.
-4. Start vatSys.
+1. Install the [vatSys Extension Host](https://github.com/YuKitsune/vatSysToolbox/tree/main/source/VatSysExtensionHost).
+2. Download `SELCAL32Extension.<version>.vsext`.
+3. Copy the file into the `Plugins` folder of your profile: `Documents\vatSys Files\Profiles\<profile name>\Plugins`.
+4. Start vatSys, or select **Reload** in the Extension Manager if vatSys is open.
 
-The extension host can stop, start, and reload the extension while vatSys runs.
+To update the extension, replace the `.vsext` file with the new one, then select **Reload** in the Extension Manager.
 
-### Plugin
+### As a plugin
 
-1. If the extension is installed, remove it. Delete the `SELCAL32Extension` `.vsext` file from the profile `Plugins` directory and from `<vatSys directory>\bin\Plugins`.
-2. Extract the zip file to one of these directories:
-   - `Documents\vatSys Files\Profiles\<profile name>\Plugins\SELCAL32Plugin`, to use the plugin with one profile.
-   - `<vatSys directory>\bin\Plugins\SELCAL32Plugin`, to use the plugin with all the profiles. The vatSys directory is usually in Program Files. To write to Program Files, you must have administrator privileges.
-3. Run `unblock-dlls.bat` in that directory. Windows blocks the DLL files that you download from the internet, and vatSys cannot load blocked files.
-4. Start vatSys.
+1. Close vatSys.
+2. Download `SELCAL32Plugin.<version>.zip`.
+3. Extract the zip file into the `Plugins` folder of your profile: `Documents\vatSys Files\Profiles\<profile name>\Plugins\SELCAL32Plugin`.
+4. In the `SELCAL32Plugin` folder, run `unblock-dlls.bat`. Windows blocks files that you download from the internet. This script unblocks them, so that vatSys can load them.
+5. Start vatSys.
+
+To update the plugin, close vatSys, and then do the steps again.
 
 ## Messages
 
