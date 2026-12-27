@@ -1,5 +1,4 @@
 using HarmonyLib;
-using SELCAL32Extension.Core;
 using vatsys;
 
 namespace SELCAL32Extension;

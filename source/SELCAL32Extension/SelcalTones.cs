@@ -1,5 +1,4 @@
 using System.Reflection;
-using SELCAL32Extension.Core;
 
 namespace SELCAL32Extension;
 

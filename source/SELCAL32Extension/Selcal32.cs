@@ -1,4 +1,4 @@
-namespace SELCAL32Extension.Core;
+namespace SELCAL32Extension;
 
 /// <summary>
 /// The SELCAL32 tones and codes.
